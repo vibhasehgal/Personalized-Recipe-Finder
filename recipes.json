@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "name": "Strawberry Cloud Toast",
+    "emoji": "🍓",
+    "description": "A sweet, dreamy breakfast with creamy clouds.",
+    "minutes": 8,
+    "stove_required": false,
+    "ingredients": [
+      "bread",
+      "strawberries",
+      "yogurt",
+      "honey"
+    ],
+    "instructions": "Toast the bread. Spread yogurt over it, add sliced strawberries, and drizzle with honey."
+  },
+  {
+    "id": 2,
+    "name": "Pink Berry Smoothie",
+    "emoji": "🩷",
+    "description": "A cool, fruity sip for a sunny afternoon.",
+    "minutes": 5,
+    "stove_required": false,
+    "ingredients": [
+      "strawberries",
+      "banana",
+      "milk",
+      "yogurt"
+    ],
+    "instructions": "Add everything to a blender and blend until smooth. Add a splash of milk if it is too thick."
+  },
+  {
+    "id": 3,
+    "name": "Fairy Garden Salad",
+    "emoji": "🥗",
+    "description": "Fresh, crunchy, colourful and ready in minutes.",
+    "minutes": 10,
+    "stove_required": false,
+    "ingredients": [
+      "lettuce",
+      "cucumber",
+      "tomato",
+      "lemon",
+      "olive oil"
+    ],
+    "instructions": "Chop the vegetables. Mix lemon juice and olive oil, then toss everything together."
+  },
+  {
+    "id": 4,
+    "name": "Moonbeam Cheese Quesadilla",
+    "emoji": "🌙",
+    "description": "Golden, melty comfort food.",
+    "minutes": 12,
+    "stove_required": true,
+    "ingredients": [
+      "tortilla",
+      "cheese",
+      "tomato",
+      "onion"
+    ],
+    "instructions": "Place cheese and chopped vegetables on half a tortilla. Fold and cook in a pan until golden on both sides."
+  },
+  {
+    "id": 5,
+    "name": "Cinnamon Banana Bites",
+    "emoji": "🍌",
+    "description": "A tiny treat with cosy cinnamon vibes.",
+    "minutes": 7,
+    "stove_required": false,
+    "ingredients": [
+      "banana",
+      "yogurt",
+      "cinnamon",
+      "honey"
+    ],
+    "instructions": "Slice the banana, add a spoonful of yogurt, and finish with cinnamon and a little honey."
+  },
+  {
+    "id": 6,
+    "name": "Garden Pasta",
+    "emoji": "🍝",
+    "description": "A simple pasta bowl with a bright veggie sauce.",
+    "minutes": 20,
+    "stove_required": true,
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "garlic",
+      "olive oil",
+      "cheese"
+    ],
+    "instructions": "Cook pasta. Warm chopped tomato and garlic in olive oil, toss with pasta, and finish with cheese."
+  },
+  {
+    "id": 7,
+    "name": "Avocado Fairy Toast",
+    "emoji": "🥑",
+    "description": "Creamy, savoury toast with a lemony sparkle.",
+    "minutes": 6,
+    "stove_required": false,
+    "ingredients": [
+      "bread",
+      "avocado",
+      "lemon",
+      "salt"
+    ],
+    "instructions": "Mash avocado with lemon juice and a pinch of salt. Spread over bread."
+  },
+  {
+    "id": 8,
+    "name": "Chocolate Strawberry Dip",
+    "emoji": "🍫",
+    "description": "A shareable little dessert moment.",
+    "minutes": 10,
+    "stove_required": false,
+    "ingredients": [
+      "chocolate",
+      "strawberries",
+      "yogurt"
+    ],
+    "instructions": "Melt chocolate carefully in short microwave bursts, stirring between each. Dip strawberries and serve with yogurt."
+  }
+]
