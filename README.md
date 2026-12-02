@@ -1,66 +1,79 @@
-# Pantry & Recipe Alchemist
 
-## IMPORTANT: Run this as a Flask app, not with VS Code Live Server
+# Personalized Recipe Recommendation System
 
-This HTML uses Flask template syntax (`url_for` and `{{ ... }}`), so opening
-`index.html` directly or using Live Server will not run the Python backend
-or resolve the CSS/JavaScript paths.
+A Flask-based web application that helps users find recipes using the ingredients they already have.
 
-## Correct folder structure
+Instead of searching for recipes manually, users can select available ingredients and receive matching recipe suggestions. The application also displays missing ingredients, helping users decide what they can prepare.
+
+## Key Features
+
+- **Ingredient Selection:** Select ingredients available in your kitchen.
+- **Recipe Recommendations:** Find recipes that match the selected ingredients.
+- **Missing Ingredients:** See which additional ingredients are needed for a recipe.
+- **Recipe Matching:** Recipes are matched and ranked according to ingredient availability.
+- **Cooking Filters:** Filter recipes based on preparation time and cooking requirements.
+- **Custom Recipe Data:** Recipe information is stored in a JSON file.
+
+## How It Works
+
+1. The user selects ingredients from the available ingredient list.
+2. The frontend sends the selected ingredients to the Flask backend.
+3. Python compares the selected ingredients with each recipe's ingredients.
+4. Matching and missing ingredients are identified.
+5. Recipes are ranked and displayed to the user.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Recipe matching and backend logic |
+| Flask | Web application framework |
+| HTML | Page structure |
+| CSS | Styling and layout |
+| JavaScript | User interaction and frontend functionality |
+| JSON | Recipe database |
+
+## Project Structure
 
 ```text
-pantry_recipe_alchemist_fixed/
 ├── app.py
 ├── requirements.txt
 ├── run_windows.bat
-├── data/
-│   └── recipes.json
+├── README.md
+├── .gitignore
 ├── templates/
 │   └── index.html
-└── static/
-    ├── style.css
-    └── script.js
+├── static/
+│   ├── style.css
+│   └── script.js
+└── data/
+    └── recipes.json
 ```
 
-## Run on Windows in VS Code
+## Running the Project Locally
 
-1. Extract this folder.
-2. In VS Code choose **File → Open Folder** and select `pantry_recipe_alchemist_fixed`.
-3. Open **Terminal → New Terminal**.
-4. Run:
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Create a virtual environment:
 
-   ```powershell
-   python -m venv .venv
-   .venv\Scripts\Activate.ps1
-   python -m pip install -r requirements.txt
-   python app.py
-   ```
+```bash
+python -m venv .venv
+```
 
-   If PowerShell blocks activation, skip the activation command and run:
+4. Install the dependencies:
 
-   ```powershell
-   .venv\Scripts\python.exe -m pip install -r requirements.txt
-   .venv\Scripts\python.exe app.py
-   ```
+```bash
+pip install -r requirements.txt
+```
 
-5. Wait until the terminal says the server is running, then open
-   **http://127.0.0.1:5000** in your browser.
-6. Keep the terminal open while using the site. Press `Ctrl+C` to stop it.
+5. Run the Flask application:
 
-You can alternatively double-click `run_windows.bat`; it creates a virtual
-environment, installs Flask and starts the app.
+```bash
+python app.py
+```
 
-## Why Live Server showed plain HTML
+6. Open `http://127.0.0.1:5000` in your browser.
 
-Live Server serves static files only. It does not execute Python or Flask's
-Jinja template expressions. Flask must serve the page so it can process
-`url_for(...)` and load assets from the `static/` folder.
+## Project Objective
 
-## Features
-
-- Select ingredients in the pantry.
-- Rank recipes by ingredient match percentage.
-- Show missing ingredients.
-- Filter by cooking time and stove requirement.
-- Expand recipe instructions.
-- Add custom recipes, saved to `data/recipes.json`.
+The goal of this project is to simplify meal discovery by connecting available kitchen ingredients with suitable recipes, reducing the need to search through recipes one by one.
